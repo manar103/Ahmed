@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ahmed Ashraf — Portfolio</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">Ahmed Ashraf</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navmenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navmenu">
+          <ul class="navbar-nav ms-auto align-items-center">
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#services">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+            <li class="nav-item ms-2">
+              <button
+                class="theme-toggle"
+                id="theme-toggle"
+                aria-label="Toggle theme"
+              >
+                <i class="fas fa-sun"></i>
+                <i class="fas fa-moon"></i>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-7" data-aos="fade-right" data-aos-duration="800">
+            <h1 class="display-4 fw-bold">Ahmed Ashraf</h1>
+            <p class="lead text-muted">
+              Junior .NET Developer and Computer Science graduate with a strong foundation in software development and problem solving. Skilled in C#, .NET, database management, and building desktop and mobile applications.
+            </p>
+            <div class="mt-4">
+              <a href="#projects" class="btn btn-primary me-3">View Projects</a>
+              <a href="#contact" class="btn btn-outline-primary">Contact Me</a>
+              <a
+                href="CV-Ahmed-Ashraf_Asp.net core Developer.pdf"
+                download
+                class="btn btn-outline-secondary ms-2"
+              >
+                <i class="fas fa-download me-2"></i>Download CV
+              </a>
+            </div>
+            <div class="mt-4">
+              <span class="pill">.NET Developer</span>
+              <span class="ms-3 text-muted"
+                >Junior Developer (06/2025 - 03/2026)</span
+              >
+            </div>
+            <div class="social-links mt-4">
+              <a
+                href="https://www.linkedin.com/in/ahmed-ashraf-a02a30217"
+                target="_blank"
+                class="social-link"
+              >
+                <i class="fab fa-linkedin"></i>
+              </a>
+              <a
+                href="https://github.com/AhmedAshraf200"
+                target="_blank"
+                class="social-link"
+              >
+                <i class="fab fa-github"></i>
+              </a>
+              <a
+                href="https://wa.me/201226395519"
+                target="_blank"
+                class="social-link whatsapp"
+              >
+                <i class="fab fa-whatsapp"></i>
+              </a>
+            </div>
+          </div>
+          <div
+            class="col-md-5 text-center mt-4 mt-md-0"
+            data-aos="fade-left"
+            data-aos-duration="800"
+            data-aos-delay="200"
+          >
+            <div class="profile-img-container">
+              <img src="img/Ahmed.jpeg" alt="Ahmed Ashraf" class="profile-img" id="profileImage" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section id="about">
+      <div class="container">
+        <h2 class="mb-4 fw-bold" data-aos="fade-up">About Me</h2>
+        <p class="mb-4" data-aos="fade-up" data-aos-delay="100">
+          Junior .NET Developer and Computer Science graduate with a strong foundation in software development and problem solving. Skilled in C#, .NET, database management, and building desktop and mobile applications. Passionate about developing scalable applications and continuously learning modern technologies. Completed military service with IT support experience.
+        </p>
+
+        <div class="row mt-5">
+          <div class="col-md-6" data-aos="fade-right" data-aos-delay="200">
+            <h4 class="mb-3 fw-bold">Education</h4>
+            <div class="education-item">
+              <h5>Bachelors' Degree of Computer Science and Artificial Intelligence</h5>
+              <p class="text-muted">
+                Helwan University - Cairo, Egypt
+              </p>
+              <p class="text-muted">Graduated: 05/2024</p>
+              <p class="text-muted"><strong>Graduation Project:</strong> Egyptian Landmarks App (A+)</p>
+              <ul class="text-muted">
+                <li>Developed a cross-platform app with AI image classification and RAG-based chatbot</li>
+                <li>Built scalable RESTful APIs with vector search system using FAISS</li>
+              </ul>
+            </div>
+            <div class="education-item mt-4">
+              <h5>Nanodegree of Freelance Fast Forward (3Fs)</h5>
+              <p class="text-muted">
+                Udacity - Cairo, Egypt | 09/2024 – 12/2024
+              </p>
+              <p class="text-muted">Front End Web Developer</p>
+            </div>
+          </div>
+          <div class="col-md-6" data-aos="fade-left" data-aos-delay="200">
+            <h4 class="mb-3 fw-bold">Professional Experience</h4>
+            <div class="experience-item">
+              <h5>IT Support Specialist</h5>
+              <p class="text-muted">
+                During Military Service | 06/2025 – 03/2026
+              </p>
+              <ul class="text-muted">
+                <li>Troubleshooting and maintenance for hardware, software, and networks</li>
+                <li>Installed, configured, and managed systems, devices, and network infrastructure</li>
+              </ul>
+            </div>
+
+            <h4 class="mt-4 mb-3 fw-bold">Languages</h4>
+            <ul class="text-muted">
+              <li><strong>Arabic:</strong> Native</li>
+              <li><strong>English:</strong> Level B2 (Advanced)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="bg-light-custom">
+      <div class="container">
+        <div class="main-title text-center" data-aos="fade-up">
+          <h2 class="fw-bold">My <span class="accent-text">Services</span></h2>
+          <p class="text-muted">
+            Specialized in building robust .NET applications, scalable backend systems, and modern desktop solutions.
+          </p>
+        </div>
+        <div class="services-container">
+          <div class="row">
+            <div
+              class="col-md-6 col-lg-4 mb-4"
+              data-aos="fade-up"
+              data-aos-delay="100"
+            >
+              <div class="service-box">
+                <div class="service-icon">
+                  <i class="fa-solid fa-laptop-code"></i>
+                </div>
+                <h3>Desktop Applications</h3>
+                <p>
+                  I develop robust Windows desktop applications using C# and .NET Framework, with advanced features for data management and user interface design.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="col-md-6 col-lg-4 mb-4"
+              data-aos="fade-up"
+              data-aos-delay="200"
+            >
+              <div class="service-box">
+                <div class="service-icon">
+                  <i class="fa-solid fa-server"></i>
+                </div>
+                <h3>Web APIs Development</h3>
+                <p>
+                  I build scalable RESTful APIs using ASP.NET Core with role-based access control, JWT authentication, and secure database management.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="col-md-6 col-lg-4 mb-4"
+              data-aos="fade-up"
+              data-aos-delay="300"
+            >
+              <div class="service-box">
+                <div class="service-icon">
+                  <i class="fa-solid fa-database"></i>
+                </div>
+                <h3>Database Management</h3>
+                <p>
+                  I design and manage SQL databases with schema migrations, advanced queries, and optimized data structures for high-performance applications.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="col-md-6 col-lg-4 mb-4"
+              data-aos="fade-up"
+              data-aos-delay="400"
+            >
+              <div class="service-box">
+                <div class="service-icon">
+                  <i class="fa-solid fa-mobile-screen-button"></i>
+                </div>
+                <h3>Clean Architecture</h3>
+                <p>
+                  I implement scalable, maintainable applications using design patterns, SOLID principles, and clean code practices for long-term sustainability.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="col-md-6 col-lg-4 mb-4"
+              data-aos="fade-up"
+              data-aos-delay="500"
+            >
+              <div class="service-box">
+                <div class="service-icon">
+                  <i class="fa-solid fa-code"></i>
+                </div>
+                <h3>Unit Testing & QA</h3>
+                <p>
+                  I implement comprehensive unit testing and quality assurance practices to ensure code reliability, maintainability, and zero defects.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="col-md-6 col-lg-4 mb-4"
+              data-aos="fade-up"
+              data-aos-delay="600"
+            >
+              <div class="service-box">
+                <div class="service-icon">
+                  <i class="fa-solid fa-wrench"></i>
+                </div>
+                <h3>Support & Maintenance</h3>
+                <p>
+                  I provide ongoing technical support, bug fixes, performance optimization, and system maintenance to keep your applications running smoothly.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <h2 class="mb-4 fw-bold text-center" data-aos="fade-up">Skills</h2>
+
+        <div class="row">
+          <div class="col-md-6" data-aos="fade-right" data-aos-delay="100">
+            <h4 class="mb-3">Technical Skills</h4>
+            <div class="skill-item mb-4">
+              <div class="d-flex justify-content-between">
+                <span>C#</span>
+                <span>90%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar" data-width="90"></div>
+              </div>
+            </div>
+            <div class="skill-item mb-4">
+              <div class="d-flex justify-content-between">
+                <span>.NET Framework & .NET Core</span>
+                <span>85%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar" data-width="85"></div>
+              </div>
+            </div>
+            <div class="skill-item mb-4">
+              <div class="d-flex justify-content-between">
+                <span>ASP.NET Core (Web API)</span>
+                <span>80%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar" data-width="80"></div>
+              </div>
+            </div>
+            <div class="skill-item mb-4">
+              <div class="d-flex justify-content-between">
+                <span>SQL & Database Design</span>
+                <span>85%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar" data-width="85"></div>
+              </div>
+            </div>
+            <div class="skill-item mb-4">
+              <div class="d-flex justify-content-between">
+                <span>OOP & Design Patterns</span>
+                <span>80%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar" data-width="80"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6" data-aos="fade-left" data-aos-delay="100">
+            <h4 class="mb-3">Tools & Technologies</h4>
+            <div class="skill-item mb-4">
+              <div class="d-flex justify-content-between">
+                <span>Git & GitHub</span>
+                <span>90%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar" data-width="90"></div>
+              </div>
+            </div>
+            <div class="skill-item mb-4">
+              <div class="d-flex justify-content-between">
+                <span>Visual Studio</span>
+                <span>85%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar" data-width="85"></div>
+              </div>
+            </div>
+            <div class="skill-item mb-4">
+              <div class="d-flex justify-content-between">
+                <span>RESTful APIs & JWT</span>
+                <span>80%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar" data-width="80"></div>
+              </div>
+            </div>
+            <div class="skill-item mb-4">
+              <div class="d-flex justify-content-between">
+                <span>Unit Testing</span>
+                <span>75%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar" data-width="75"></div>
+              </div>
+            </div>
+            <div class="skill-item mb-4">
+              <div class="d-flex justify-content-between">
+                <span>HTML5, CSS3, JavaScript</span>
+                <span>75%</span>
+              </div>
+              <div class="progress">
+                <div class="progress-bar" data-width="75"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row mt-5">
+          <div class="col-12" data-aos="fade-up" data-aos-delay="200">
+            <h4 class="mb-3 text-center">Soft Skills</h4>
+            <div class="soft-skills-container">
+              <div class="soft-skill-item">
+                <i class="fas fa-comments"></i>
+                <span>Effective Communication</span>
+              </div>
+              <div class="soft-skill-item">
+                <i class="fas fa-lightbulb"></i>
+                <span>Problem Solving</span>
+              </div>
+              <div class="soft-skill-item">
+                <i class="fas fa-users"></i>
+                <span>Team Collaboration</span>
+              </div>
+              <div class="soft-skill-item">
+                <i class="fas fa-tasks"></i>
+                <span>Time Management</span>
+              </div>
+              <div class="soft-skill-item">
+                <i class="fas fa-sync-alt"></i>
+                <span>Adaptability</span>
+              </div>
+              <div class="soft-skill-item">
+                <i class="fas fa-search"></i>
+                <span>Attention to Detail</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="bg-light-custom">
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-center mb-5">
+          <h2 class="fw-bold" data-aos="fade-up">Projects</h2>
+          <a
+            class="text-decoration-none fw-bold"
+            href="https://github.com/AhmedAshraf200"
+            target="_blank"
+            data-aos="fade-up"
+            data-aos-delay="100"
+            >View on GitHub <i class="fas fa-arrow-right"></i
+          ></a>
+        </div>
+
+        <div class="row g-4">
+          <div
+            class="col-md-6 col-lg-4"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <div class="card project-card h-100">
+              <img
+                src="img/egypt.jfif"
+                class="card-img-top"
+                alt="Egyptian Landmarks"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title fw-bold">Egyptian Landmarks App</h5>
+                <p class="card-text text-muted">
+                  Graduation Project (A+) - Cross-platform app with AI image classification and RAG-based chatbot for Q&A. Built scalable RESTful APIs and vector search system using FAISS.
+                </p>
+                <div class="project-links mt-auto">
+                  <a
+                    href="https://github.com/AhmedAshraf200/Egyptian-Landmarks-App-Graduation-Project"
+                    target="_blank"
+                    class="btn btn-outline-primary me-2"
+                  >
+                    <i class="fab fa-github me-1"></i> GitHub
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="col-md-6 col-lg-4"
+            data-aos="fade-up"
+            data-aos-delay="300"
+          >
+            <div class="card project-card h-100">
+              <img src="img/What.jpeg" class="card-img-top" alt="DevOpsBoard" />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title fw-bold">DevOpsBoard Task Management</h5>
+                <p class="card-text text-muted">
+                  ASP.NET Core Web API with secure RESTful APIs featuring role-based access control (RBAC) and JWT authentication. Implemented database schema migrations and robust file attachment system.
+                </p>
+                <div class="project-links mt-auto">
+                  <a
+                    href="https://github.com/AhmedAshraf200/DevOpsBoard-Task-Management-WebAPI"
+                    target="_blank"
+                    class="btn btn-outline-primary me-2"
+                  >
+                    <i class="fab fa-github me-1"></i> GitHub
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="col-md-6 col-lg-4"
+            data-aos="fade-up"
+            data-aos-delay="400"
+          >
+            <div class="card project-card h-100">
+              <img
+                src="img/Image.png"
+                class="card-img-top"
+                alt="Military Management System"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title fw-bold">Military Management System</h5>
+                <p class="card-text text-muted">
+                  Desktop application built with C# and .NET Framework using Windows Forms. Developed a system for managing personnel records with advanced filtering, soft delete functionality, and automated reporting with Excel exports.
+                </p>
+                <div class="project-links mt-auto">
+                  <a
+                    href="https://github.com/AhmedAshraf200/MilitaryManagementSystem"
+                    target="_blank"
+                    class="btn btn-outline-primary me-2"
+                  >
+                    <i class="fab fa-github me-1"></i> GitHub
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          
+    </section>
+
+    <section id="contact">
+  <div class="container">
+    <h2 class="mb-4 fw-bold text-center" data-aos="fade-up">Contact</h2>
+    <div class="row justify-content-center">
+      <div class="col-md-8" data-aos="fade-up" data-aos-delay="100">
+        <div class="contact-info text-center">
+          <p class="mb-3">
+            <i class="fas fa-map-marker-alt me-2"></i>Ahmed Ashraf — Cairo, Egypt
+          </p>
+          <p class="mb-3">
+            <i class="fas fa-envelope me-2"></i>Email:
+            <a href="mailto:ahmedashraf2413@gmail.com" class="text-decoration-none">ahmedashraf2413@gmail.com</a>
+          </p>
+          <p class="mb-3">
+            <i class="fas fa-phone me-2"></i>Phone:
+            <a href="tel:+201226395519" class="text-decoration-none">+20 122 639 5519 | +20 120 182 0957</a>
+          </p>
+          
+          <p class="mb-0">
+            <i class="fab fa-linkedin me-2"></i>LinkedIn:
+            <a href="https://www.linkedin.com/in/ahmed-ashraf-a02a30217" target="_blank" class="text-decoration-none me-3">ahmed-ashraf-a02a30217</a>
+            
+            <i class="fab fa-github me-2"></i>GitHub:
+            <a href="https://github.com/AhmedAshraf200" target="_blank" class="text-decoration-none">AhmedAshraf200</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <footer>
+      <div class="container text-center">
+        <small>© 2026 Ahmed Ashraf </small>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
